@@ -1,4 +1,6 @@
-# Funcionamento
+# Funcionamento das páginas
+
+Está parte será responsável por explicar o funcionamento das páginas feitas. Para mais informações sobre o modelo definido para o tipo "Movie", acesse o link aqui.
 
 As páginas feitas em ruby com auxílio do Rails, possuem um sistema de routers para serem encontradas ao serem hospedadas pelo servidor. 
 ```
@@ -25,3 +27,32 @@ Os títulos dos valores gerados são colocados na lista junto com o link para a 
   </li>
 <% end %>
 ```
+
+## Formulário
+
+Para as páginas de criação de novos filmes e a edição de filmes existentes, foi utilizado um formulário que é idêntico em ambas as páginas. Como uma maneira de evitar a repetição de código, foi criado o arquivo `_form.html.erb` com o formulário que seria utilizado.
+
+Iniciando com `<%= form_with model: movie do |form| %>` o formulário será iniciado com a variável form que será utilizada nos campos e utiliza como modelo o que foi definido em "movie" para poder fazer a associação dos valores que serão passados com os campos do objeto que será salvo.
+
+Todos os campos seguem o mesmo padrão que ficou confinado em divs como a parte a seguir:
+```
+<div>
+  <%= form.label "Título" %><br>
+  <%= form.text_field :titulo %>
+  <% movie.errors.full_messages_for(:titulo).each do |message| %>
+    <div><%= message %></div>
+  <% end %>
+</div>
+```
+O campo de "Título" e "Classificação" foram do tipo `text_field` e os campos "Descrição" e "Data de Lançamento" foram dos tipos `text_area`.
+
+A parte que possuir `errors.full_messages_for` está utilizando o método each e o "do" para conseguir obter os erros que foram encontrados no campo especificado e mostrá-lo logo a baixo dos respectivos campos.
+
+Ao final do formulário foi incluído o botão para o envio dos dados: `<div> <%= form.submit %> </div>`.
+
+
+
+
+
+
+
