@@ -1,6 +1,6 @@
 # Funcionamento das páginas
 
-Está parte será responsável por explicar o funcionamento das páginas feitas. Para mais informações sobre o modelo definido para o tipo "Movie", acesse o link aqui.
+Está parte será responsável por explicar o funcionamento das páginas feitas. Para mais informações sobre o modelo definido para o tipo "Movie", acesse o link [aqui](https://github.com/TheMasterGame0/MyRottenPotatoes/wiki/Modelo).
 
 As páginas feitas em ruby com auxílio do Rails, possuem um sistema de routers para serem encontradas ao serem hospedadas pelo servidor. 
 ```
