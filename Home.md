@@ -50,9 +50,14 @@ A parte que possuir `errors.full_messages_for` está utilizando o método each e
 
 Ao final do formulário foi incluído o botão para o envio dos dados: `<div> <%= form.submit %> </div>`.
 
+As páginas que farão uso do formulário tem a linha `<%= render "form", movie: @movie %>` para renderizar o formulário montado passando a instância da classe Movie para ele. No caso do new, essa instância ainda estará vazia e por isso o form virá em branco.
 
+## Mostrar instância de Movie
 
+A página que ficou responsável por mostrar algum filme que foi selecionado na página inicial começa com o título do filme selecionado e nos 3 parágrafos seguintes lista os demais parâmetros de "movie" que são classificação indicativa, descrição e data de lançamento.
 
-
-
-
+Ao final das informações foram incluídos dois botões:
+<ul>
+<li> Editar: Utiliza `edit_movie_path(@movie)` para renderizar a página de edição com as informações do filme da página atual.
+<li> Deletar: Fica responsável por deletar o filme atual chamando o método `:delete`. Por garantia ainda pede uma confirmação do usuário antes de executar o método.
+</ul>
