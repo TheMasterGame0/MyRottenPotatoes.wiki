@@ -39,13 +39,13 @@ Para conseguir definir as diferentes operações que precisariam ser feitas com 
 
 As definições que foram feitas são:
 <ul>
-<li> **index**: Define @movies como `Movie.all`, a qual lista todas as instâncias de Movie.
-<li> **new**: Define @movie como Movie.new.
-<li> **show**: Este método pega o ID que está sendo passado e utiliza o método "find(ID)" de Movie e atribui o resultado a @movie.
-<li> **edit**: Como o método show, pega o ID e busca em Movie por ele para atribuí-lo a @movie.
-<li> **destroy**: Obtem a instância de Movie pelo id, utiliza o método destroy nele e utiliza ´redirect_to root_path´ para renderizar a página raiz que foi definida.
-<li> **create**: Utiliza Movie.new(movie_params) para obter a nova instância de movie e em seguida utiliza o método save no objeto criado. Se for um sucesso a página do filme criado é renderizada caso contrário o erro é informado.
-<li> *update* : Utiliza o método find para encontrar a instância de Movie que será atualizada, utiliza o método update(movie_params) para atualizar a instância de movie. Se for um sucesso renderiza a página do filme atualizado, caso contrário mostra que ocorreu um erro.
+<li> index: Define @movies como `Movie.all`, a qual lista todas as instâncias de Movie.
+<li> new: Define @movie como Movie.new.
+<li> show: Este método pega o ID que está sendo passado e utiliza o método "find(ID)" de Movie e atribui o resultado a @movie.
+<li> edit: Como o método show, pega o ID e busca em Movie por ele para atribuí-lo a @movie.
+<li> destroy: Obtem a instância de Movie pelo id, utiliza o método destroy nele e utiliza ´redirect_to root_path´ para renderizar a página raiz que foi definida.
+<li> create: Utiliza Movie.new(movie_params) para obter a nova instância de movie e em seguida utiliza o método save no objeto criado. Se for um sucesso a página do filme criado é renderizada caso contrário o erro é informado.
+<li> update : Utiliza o método find para encontrar a instância de Movie que será atualizada, utiliza o método update(movie_params) para atualizar a instância de movie. Se for um sucesso renderiza a página do filme atualizado, caso contrário mostra que ocorreu um erro.
 </ul>
 
 Para auxiliar os métodos criados, foi definida o método privado `movie_params` que obtém os parâmetros necessários para instanciar Movie e os passa para quem chamar o método.
